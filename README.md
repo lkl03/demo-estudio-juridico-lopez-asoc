@@ -1,2 +1,7 @@
-# demo-estudio-juridico-lopez-asoc
-Demo web para ESTUDIO JURIDICO LOPEZ &amp; ASOC. — diseñada por eterlab.
+# ESTUDIO JURIDICO LOPEZ & ASOC.
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
